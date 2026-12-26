@@ -53,3 +53,34 @@ footer{text-align:center;padding:1.5rem;background:var(--navy);color:var(--white
   #links.open{display:flex;flex-direction:column;gap:.5rem}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+a:has(img[src$="profile.jpg"]) {
+  display: block !important;
+  width: min(260px, 70vw) !important;
+  height: auto !important;
+  aspect-ratio: auto !important;
+  margin: 0 auto !important;
+  background: none !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  overflow: visible !important;
+  text-align: center;
+}
+
+img[src$="profile.jpg"] {
+  display: block !important;
+  position: static !important;
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: 1 / 1 !important;
+  object-fit: cover !important;
+  border-radius: 50% !important;
+}
+
+a:has(img[src$="profile.jpg"]) span {
+  position: static !important;
+  display: block !important;
+  margin-top: 12px;
+  background: none !important;
+  color: inherit !important;
+}
